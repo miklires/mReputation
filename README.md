@@ -40,7 +40,7 @@
 
 ## Quick start
 
-1. Put `mReputation-1.2.0.jar` in `plugins/` and start the server.
+1. Put `mReputation-1.2.1.jar` in `plugins/` and start the server.
 2. Review `plugins/mReputation/config.yml`; the generated defaults are safe to use immediately.
 3. Give moderators `mreputation.command.modify` and `mreputation.command.history.other`.
 4. Use `/rep show`, `/rep tiers`, and `/rep top` to inspect the system.
@@ -96,7 +96,7 @@ The update check only reports a newer compatible Modrinth version. It never down
 ./gradlew clean build
 ```
 
-The distributable file is `build/libs/mReputation-1.2.0.jar`.
+The distributable file is `build/libs/mReputation-1.2.1.jar`.
 
 [Report an issue](https://github.com/miklires/mReputation/issues) · [View source](https://github.com/miklires/mReputation) · [Join Discord](https://discord.gg/pes25cnWKy)
 

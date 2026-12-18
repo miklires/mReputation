@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.1 - 2026-12-18
+
+- Clamp player-vote reputation changes correctly at the configured integer bounds.
+- Built and tested against the stable Paper API for Minecraft 26.3.
+
 ## 1.2.0 - 2026-10-11
 
 - Added an opt-in player-voting API for mProfile with positive and separately controlled negative votes.

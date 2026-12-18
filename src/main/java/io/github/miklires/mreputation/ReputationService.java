@@ -127,7 +127,7 @@ public final class ReputationService implements ReputationAPI {
         int oldDirection = previous == null ? 0 : previous.direction();
         int delta = (direction - oldDirection) * points;
         int oldValue = get(targetId);
-        boolean changed = apply(targetId, safeName(targetId, targetName), oldValue, policy.set(oldValue + delta),
+        boolean changed = apply(targetId, safeName(targetId, targetName), oldValue, policy.set((long) oldValue + delta),
                 "player:" + voterId, (direction > 0 ? "Player endorsement: " : "Player negative vote: ") + safeEvidence,
                 false);
         if (!changed) return ReputationVoteResult.REJECTED;

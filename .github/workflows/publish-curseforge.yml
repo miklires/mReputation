@@ -59,14 +59,14 @@ jobs:
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
         run: |
           set -euo pipefail
-          artifact="build/libs/mReputation-1.2.0.jar"
+          artifact="build/libs/mReputation-1.2.1.jar"
           test -n "$CURSEFORGE_PROJECT_ID"
           test -n "$CURSEFORGE_TOKEN"
           test -f "$artifact"
           metadata=$(jq -nc --rawfile changelog CHANGELOG.md '{
             changelog: $changelog,
             changelogType: "markdown",
-            displayName: "mReputation 1.2.0",
+            displayName: "mReputation 1.2.1",
             gameVersionNames: ["26.3"],
             releaseType: "release"
           }')
