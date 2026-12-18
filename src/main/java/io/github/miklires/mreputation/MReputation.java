@@ -1,7 +1,6 @@
 package io.github.miklires.mreputation;
 
 import io.github.miklires.mreputation.api.ReputationAPI;
-import org.bstats.bukkit.Metrics;
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.ServicePriority;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -28,8 +27,6 @@ public final class MReputation extends JavaPlugin {
             getCommand("reputation").setTabCompleter(command);
         }
         if (getServer().getPluginManager().isPluginEnabled("PlaceholderAPI")) new PlaceholderHook(this).register();
-        int metricsId = Math.max(0, getConfig().getInt("metrics.bstats-id", 0));
-        if (getConfig().getBoolean("metrics.enabled", true) && metricsId > 0) new Metrics(this, metricsId);
         if (getConfig().getBoolean("updates.enabled", true)) UpdateChecker.checkAsync(this,
                 getConfig().getString("updates.modrinth-project-id", ""));
         getLogger().info("mReputation " + getPluginMeta().getVersion() + " enabled");

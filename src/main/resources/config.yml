@@ -52,9 +52,6 @@ zero-action:
   enabled: false
   # Runs as console when reputation reaches the configured minimum.
   command: "ban {player} Reputation reached zero"
-metrics:
-  enabled: true
-  bstats-id: 33360
 updates:
   enabled: true
   modrinth-project-id: "mReputation"

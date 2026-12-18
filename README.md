@@ -12,7 +12,6 @@
     <a href="https://discord.gg/pes25cnWKy"><img alt="Discord" src="https://tr7zw.github.io/uikit/social_buttons_icon/Discord-Button-64.png"></a>
   </p>
   <p>
-    <a href="https://bstats.org/plugin/bukkit/mReputation/33360"><img alt="bStats 33360" src="https://img.shields.io/badge/bStats-33360-2F9BE6?style=for-the-badge"></a>
     <a href="https://github.com/miklires/mReputation/releases"><img alt="Release" src="https://img.shields.io/github/v/release/miklires/mReputation?style=for-the-badge"></a>
     <img alt="Java 25" src="https://img.shields.io/badge/Java-25-5382A1?style=for-the-badge">
   </p>
@@ -30,7 +29,7 @@
 - Optional minimum-score console action, disabled by default and executed only on a real threshold crossing.
 - English messages by default with bundled `ru_RU` localization.
 - PlaceholderAPI placeholders, Bukkit Services API and cancellable change events.
-- Paper, Purpur and Folia scheduling support plus a non-invasive Modrinth update check.
+- Paper, Purpur and Folia scheduling support.
 
 ## Requirements
 
@@ -84,11 +83,9 @@ Player voting is an integration API rather than a public mReputation command. It
 
 Obtain `ReputationAPI` from Bukkit's Services Manager. It provides score/tier reads, immutable history, bounded leaderboards, changes, sets, resets, voting capability checks, and protected votes. `ReputationChangeEvent` is cancellable. Mutation calls fire a Bukkit event and should be made from a server-owned execution context appropriate for Paper or Folia.
 
-## Telemetry and updates
+## Privacy
 
-mReputation sends anonymous server metrics to [bStats project 33360](https://bstats.org/plugin/bukkit/mReputation/33360). Scores, UUIDs, names, history and reasons are never collected. Set `metrics.enabled: false` to opt out.
-
-The update check only reports a newer compatible Modrinth version. It never downloads or installs files and can be disabled with `updates.enabled: false`.
+The plugin does not send usage telemetry to external services. The optional update check reads public Modrinth release metadata. It does not send server statistics or install updates. To turn it off, set `updates.enabled: false`.
 
 ## Build
 

@@ -37,8 +37,6 @@ final class ConfigValidator {
             config.set("zero-action.enabled", false);
             plugin.getLogger().warning("zero-action was disabled because its command is empty or unsafe");
         }
-        int metrics = config.getInt("metrics.bstats-id", 33360);
-        if (metrics < 0) config.set("metrics.bstats-id", 33360);
         String project = config.getString("updates.modrinth-project-id", "mReputation");
         if (project == null || !project.matches("[A-Za-z0-9_-]{3,64}")) config.set("updates.modrinth-project-id", "mReputation");
         if (config.getMapList("tiers").isEmpty()) config.set("tiers", defaultTiers());
