@@ -1,10 +1,10 @@
 name: mReputation
 version: ${version}
 main: io.github.miklires.mreputation.MReputation
-api-version: '26.3'
+api-version: '26.4'
 author: miklires
 description: Auditable reputation tiers, standings, history, and moderation workflows
-folia-supported: true
+folia-supported: false
 softdepend: [PlaceholderAPI]
 commands:
   reputation:
